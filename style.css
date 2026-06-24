@@ -1,0 +1,41 @@
+/* Light theme styles for the Account Opportunity Navigator */
+:root{
+  --bg: #ffffff;
+  --panel: #f7f9fb;
+  --muted: #6b7280;
+  --accent: #0b69ff;
+  --card: #ffffff;
+  --border: #e6eef8;
+  --success: #0f766e;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#0f172a}
+.topbar{padding:20px 24px; border-bottom:1px solid var(--border); background:linear-gradient(180deg, #ffffff 0%, #fbfdff 100%)}
+.topbar h1{margin:0;font-size:20px}
+.subtitle{margin:6px 0 0;color:var(--muted);font-size:13px}
+.container{display:grid;grid-template-columns:260px 1fr 360px;gap:16px;padding:18px}
+.filters{background:var(--panel);padding:12px;border-radius:8px;border:1px solid var(--border)}
+.filter-group{margin-bottom:12px}
+.filter-group label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+.filter-group input, .filter-group select{width:100%;padding:8px;border-radius:6px;border:1px solid #dbeafe;background:#fff}
+.filter-row{display:flex;gap:8px}
+.filter-actions{display:flex;justify-content:flex-end}
+.filter-actions button{background:transparent;border:1px solid var(--border);padding:6px 10px;border-radius:6px;cursor:pointer}
+.recommended-actions h3{margin:12px 0 6px;font-size:14px}
+.recommended-actions ul{padding-left:16px;margin:0}
+.opportunity-list{display:flex;flex-direction:column;gap:8px}
+.card{background:var(--card);border:1px solid var(--border);padding:12px;border-radius:8px;cursor:pointer}
+.card h3{margin:0 0 6px;font-size:15px}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge{padding:4px 8px;border-radius:999px;background:#eef2ff;color:var(--accent);font-size:12px;border:1px solid #e0e7ff}
+.score{float:right;font-weight:600;color:var(--success)}
+.detail{background:var(--panel);padding:12px;border-radius:8px;border:1px solid var(--border)}
+.detail-content .title{font-weight:700;margin:0 0 6px}
+.detail-content .section{margin-bottom:12px}
+.detail-content .section h4{margin:0 0 6px;font-size:13px}
+.hint{color:var(--muted)}
+.executive-strip{padding:12px 18px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:center}
+.exec-metric{background:var(--card);padding:8px 12px;border-radius:8px;border:1px solid var(--border)}
+.footer{padding:12px 18px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+@media (max-width:1000px){.container{grid-template-columns:1fr;}.detail{order:3}.filters{order:2}}

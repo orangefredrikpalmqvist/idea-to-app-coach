@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Account Opportunity Navigator — Solution Architect view</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Account Opportunity Navigator</h1>
+    <p class="subtitle">Designed for Solution Architects — prioritize opportunities, view technical considerations, and choose next actions.</p>
+  </header>
+
+  <section class="executive-strip" id="executiveStrip">
+    <!-- populated by JS -->
+  </section>
+
+  <main class="container">
+    <aside class="filters">
+      <div class="filter-group">
+        <label for="search">Search</label>
+        <input id="search" placeholder="Search title, account, or signals" />
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-group">
+          <label for="urgency">Min Urgency</label>
+          <select id="urgency">
+            <option value="0">Any</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="impact">Min Impact</label>
+          <select id="impact">
+            <option value="0">Any</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label for="solutionPlay">Solution Play</label>
+        <select id="solutionPlay">
+          <option value="any">Any</option>
+        </select>
+      </div>
+
+      <div class="filter-actions">
+        <button id="clearFilters">Clear</button>
+      </div>
+
+      <div class="recommended-actions">
+        <h3>Recommended Next Actions</h3>
+        <ul id="recommendedList"></ul>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div id="list" class="opportunity-list"></div>
+    </section>
+
+    <aside class="detail" id="detailPane">
+      <div id="detailContent" class="detail-content">
+        <p class="hint">Select an opportunity to see details.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <small>Built for workshop — runs from index.html (no backend).</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
